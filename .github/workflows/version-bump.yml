@@ -1,0 +1,47 @@
+name: Version Bump
+
+on:
+  push:
+
+permissions:
+  contents: write
+
+jobs:
+  bump-version:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Java 21
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+          cache: gradle
+
+      - name: Bump patch version
+        shell: bash
+        run: |
+          current_version=$(grep '^VERSION_NAME=' gradle.properties | cut -d'=' -f2)
+          IFS='.' read -r major minor patch <<< "$current_version"
+          next_patch=$((patch + 1))
+          next_version="${major}.${minor}.${next_patch}"
+          sed -i "s/^VERSION_NAME=.*/VERSION_NAME=${next_version}/" gradle.properties
+          echo "Current version: ${current_version}"
+          echo "Next version: ${next_version}"
+
+      - name: Commit bumped version
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add gradle.properties
+          git diff --cached --quiet && exit 0
+          next_version=$(grep '^VERSION_NAME=' gradle.properties | cut -d'=' -f2)
+          git commit -m "chore: bump version to ${next_version}"
+          git push origin HEAD:${GITHUB_REF_NAME}

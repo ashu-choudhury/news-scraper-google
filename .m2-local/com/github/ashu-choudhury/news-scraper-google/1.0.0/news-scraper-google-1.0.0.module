@@ -1,0 +1,129 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.github.ashu-choudhury",
+    "module": "news-scraper-google",
+    "version": "1.0.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.4"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "news-scraper-google-1.0.0.jar",
+          "url": "news-scraper-google-1.0.0.jar",
+          "size": 41613,
+          "sha512": "28b7c7d8e59db1218213e0152281820962d5a0e7778a7d0780a19a852cdcb8d5f8aadf904ad1f8da123cd890414e523eb897509db9d616f2def366fceda78157",
+          "sha256": "67c412e9c56d364867b50e12334008ad838afa1942b67b4ffa9d548eaa476e78",
+          "sha1": "b6f457c9d0bf883be2e47b6892cb8ff8ad231cef",
+          "md5": "a9e2ad8695af48dcb9ad9f8f3b7455f1"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jsoup",
+          "module": "jsoup",
+          "version": {
+            "requires": "1.18.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "news-scraper-google-1.0.0.jar",
+          "url": "news-scraper-google-1.0.0.jar",
+          "size": 41613,
+          "sha512": "28b7c7d8e59db1218213e0152281820962d5a0e7778a7d0780a19a852cdcb8d5f8aadf904ad1f8da123cd890414e523eb897509db9d616f2def366fceda78157",
+          "sha256": "67c412e9c56d364867b50e12334008ad838afa1942b67b4ffa9d548eaa476e78",
+          "sha1": "b6f457c9d0bf883be2e47b6892cb8ff8ad231cef",
+          "md5": "a9e2ad8695af48dcb9ad9f8f3b7455f1"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "news-scraper-google-1.0.0-sources.jar",
+          "url": "news-scraper-google-1.0.0-sources.jar",
+          "size": 10839,
+          "sha512": "4f796d4d2e0e3114c3416dc02516676beac1eec79364524f55ee692fb1f35b231a85ff786981a00f595383d39262acd4e5629a270d805b0a6eedac74acd4fa97",
+          "sha256": "1eeeeb0f5996d41f6691530be9db89d23e16a3761b475ac304c182bf3ae5dcd3",
+          "sha1": "bb6ea194643686cfee753d70487f847fa90ea6d7",
+          "md5": "77a21323792130e578fabbafa85fb1af"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "news-scraper-google-1.0.0-javadoc.jar",
+          "url": "news-scraper-google-1.0.0-javadoc.jar",
+          "size": 261,
+          "sha512": "cfb186f3fcae7d3a2479271d3ac6385cf32955de3b94b05b243428d480d3bec37326f4f288f31068a77cce51e9f132931805917f1539c0a1aafeb3a7826034c1",
+          "sha256": "52b58640e40737badf4696e528c86b37cb37c823a9673b88b6bf1fd00976657d",
+          "sha1": "e8d1de9ad0e15bd353b08fb35e6d32b1952a888f",
+          "md5": "e10614ee9ed8206ee2806f8d4d2bc551"
+        }
+      ]
+    }
+  ]
+}

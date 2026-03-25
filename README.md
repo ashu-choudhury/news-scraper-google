@@ -19,15 +19,53 @@ A Kotlin/JVM library for fetching Google News RSS headlines and resolving a sele
 
 ## Installation
 
-This project is currently a local Gradle/Kotlin library project.
+### Via JitPack
 
-Build the library:
+1. Add JitPack to your repositories:
+
+Gradle Kotlin DSL:
+
+```kotlin
+repositories {
+    mavenCentral()
+    maven(url = "https://jitpack.io")
+}
+```
+
+2. Add the dependency:
+
+```kotlin
+dependencies {
+    implementation("com.github.ashu-choudhury:news-scraper-google:VERSION")
+}
+```
+
+Replace `VERSION` with a Git tag, release tag, or commit hash published from this repository.
+
+Example:
+
+```kotlin
+dependencies {
+    implementation("com.github.ashu-choudhury:news-scraper-google:1.0.0")
+}
+```
+
+### Local Build
+
+Build the library locally:
 
 ```powershell
 .\gradlew build
 ```
 
 The generated artifacts are placed in `build/libs/`.
+
+### JitPack Publishing Notes
+
+- Repository: `https://github.com/ashu-choudhury/news-scraper-google`
+- Group: `com.github.ashu-choudhury`
+- Artifact: `news-scraper-google`
+- Version: use a Git tag, release tag, or commit hash
 
 ## Quick Start
 
